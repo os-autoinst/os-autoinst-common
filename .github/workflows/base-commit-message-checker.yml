@@ -3,6 +3,8 @@ name: 'Commit message check'
 on:
   workflow_call:
 
+permissions: {}
+
 jobs:
   base-check-commit-message:
     name: Check commit message
