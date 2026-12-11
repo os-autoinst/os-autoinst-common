@@ -12,7 +12,9 @@ regex-style-search=True
 regex=^https?:\/\/\S+$
 
 [ignore-by-title]
-# "git subrepo" creates automatic, non-conventional commits we need to accept
+# "git subrepo" and dependency updates create automatic, non-conventional commits
+# we need to accept. Mergify generates `ci(mergify):` subjects that can exceed the
+# title length limit and cannot be fixed on the bot's branch.
 # https://progress.opensuse.org/issues/198254
-regex=^(git subrepo pull|(chore|build)\(deps(-dev)?\): bump)
+regex=^(git subrepo pull|(chore|build)\(deps(-dev)?\): bump|ci\(mergify\):)
 ignore=all
