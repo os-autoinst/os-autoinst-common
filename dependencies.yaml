@@ -10,6 +10,12 @@ targets:
     # save %_require into cpanfile section
     develop: develop
     test: test
+  # Sections installed into container/os-autoinst_common_dev/Dockerfile
+  docker:
+    - main
+    - develop
+    - docker
+    - test
 
 main_requires:
   # Needed until preaction/Log-Any#105 is solved.
@@ -17,14 +23,25 @@ main_requires:
   perl(Module::CPANfile):
 
 develop_requires:
-  perl(Perl::Tidy): '== 20260705'
+  perl(Perl::Tidy): '== 20260826.0.0'
   perl(Code::TidyAll):
   perl(Perl::Critic):
   perl(Perl::Critic::Community):
   perl(Test::Perl::Critic):
+  perl(Mojo::File):
+  perl(YAML::PP):
   python3-gitlint:
   expect:  # for unbuffer
   shfmt:
+docker_requires:
+  ShellCheck:
+  file:
+  git-core:
+  make:
+  perl:
+  python3:
+  python3-yamllint:
+  which:
 
 cover_requires:
   perl(Devel::Cover):

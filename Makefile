@@ -14,7 +14,7 @@ help: ## Display this help
 
 .PHONY: update-deps
 update-deps: ## Update dependencies
-	tools/update-deps --cpanfile cpanfile
+	tools/update-deps --cpanfile cpanfile --dockerfile container/os-autoinst_common_dev/Dockerfile
 
 .PHONY: setup-hooks
 setup-hooks: ## Install pre-commit git hooks
