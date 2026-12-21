@@ -34,7 +34,7 @@ pull_request_rules:
       - "#commits=1"
       # A bump edits these paths only; a hand edit amended into the bot's own
       # commit would pass, which these conditions cannot detect
-      - -files~=^(?!(\.github/workflows/[^/]+\.ya?ml)$).+
+      - -files~=^(?!(?:uv\.lock|pyproject\.toml|\.github/workflows/[^/]+\.ya?ml)$).+
     actions: &squash
       merge:
         method: squash
