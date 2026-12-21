@@ -18,6 +18,7 @@ RUN zypper in -y -C \
        perl \
        python3 \
        python3-gitlint \
+       python3-typer \
        python3-yamllint \
        shfmt \
        which \
