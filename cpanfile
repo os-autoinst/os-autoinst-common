@@ -16,10 +16,12 @@ on 'test' => sub {
 
 on 'develop' => sub {
     requires 'Code::TidyAll';
+    requires 'Mojo::File';
     requires 'Perl::Critic';
     requires 'Perl::Critic::Community';
-    requires 'Perl::Tidy', '== 20260705';
+    requires 'Perl::Tidy', '== 20260826.0.0';
     requires 'Test::Perl::Critic';
+    requires 'YAML::PP';
 
 };
 
